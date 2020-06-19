@@ -4,10 +4,6 @@ Welcome to the rms-employee-service wiki!
 </strong>
 </h1>
 
-<h3>
-This is a living document, details subject to change
-</h3>
-
 ```
 Please note that at the time of writing this, the most up-to-date 
 development branch is pre-dev. This may be changed to the dev branch
