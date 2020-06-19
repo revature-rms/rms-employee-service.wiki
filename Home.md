@@ -5,6 +5,10 @@ Welcome to the rms-employee-service wiki!
 </h1>
 
 ```
+Please note that at the time of writing this, most up-to-date 
+development branch is pre-dev. This may be changed to the dev branch
+by the time our application is passed on to the next batch.
+
 To deploy this application locally, you will need to first boot:
    config-service
    discovery-service
