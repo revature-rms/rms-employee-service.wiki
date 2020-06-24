@@ -5,6 +5,13 @@ Welcome to the rms-employee-service wiki!
 </h1>
 
 ```
+This service will be responsible for all functionalities related to 
+the employee objects of the application. This will 
+be the direct point of contact from the gateway service for all 
+write, update, and delete requests. Read requests will be directed 
+from the search service to this service or read requests regarding 
+the previously mentioned object. 
+
 Please note that at the time of writing this, the most up-to-date 
 development branch is pre-dev. This may be changed to the dev branch
 by the time our application is passed on to the next batch.
